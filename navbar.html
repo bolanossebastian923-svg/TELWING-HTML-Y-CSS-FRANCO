@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <title>Document</title>
+</head>
+<body class="bg-yellow-50 font-sans ">
+    <nav class="flex items-center justify-between px-6 py-4 border-b border-gray-200">
+        <a href="#" class="bg-gray-900 text-white font-bold px-4 py-2 rounded-md text-sm">
+            Alejandro Bolaños
+        </a>
+        <ul class="flex gap-6">
+            <li><a href="http://" class="text-blue-500 font-semibold hover:text-blue-700">HOME</a></li>
+            <li><a href="http://" class="text-blue-500 font-semibold hover:text-blue-700">PORTAFOLIO</a></li>
+            <li><a href="http://" class="text-blue-500 font-semibold hover:text-blue-700">TEAM</a></li>
+        </ul>
+    </nav>
+    <section class="bg-gray-100 min-h-screen flex items items-center justify-center ">
+        <div class="conteiner mx-auto px-6 ">
+            <div class="min-h-screen flex items-center justify-between px-20 bg-gray-100">
+                <!--TEXTO-->
+                <div class="w--1/2">
+                    <h1 class="text-5*1 md:text-6x1 font-extrabold text-slate-900 mb-6">
+                        Formulario De <br> Registro 
+                    </h1>
+                    <p class="text-gray-600 text-lg leading-9">
+                        A continuación se mustra el formulario de ejemplo 
+                        contruido completamente con los controles de formulario de 
+                        Html. Cada grupo de formulario requerido tiene un estado de 
+                        validación que puede activarse al intentar evitar el formulario 
+                        sin completarlo 
+                    </p>
+                </div>
+
+                <!--Formulario-->
+                <div class="w-1/2 bg-orange-300  p-20 reunded-3x1 shadow-lg">
+                    <form>
+                        <label class="font-bold text-blue-900 mb-2">
+                            Correo 
+                        </label>
+                        <input type="email" placeholder="email address" class="w-full border rounded-x1 p-4 mb-6 focus:outline-none focus:ring-blue-500">
+                    </form>
+                    <label class="block font-bold text-blue-900 mb-2">
+                            Password
+                        </label>
+                        <input type="Password" placeholder="Password" class="w-full border rounded-x1 p-4 mb-6 focus:outline-none focus:ring-blue-500">
+                    </form>
+                    <div class="flex items-center gap-3 mb-6 ">
+                        <input type="checbox" class="w-5 h-5 bg-white">
+                        <span class="font-semibold">Recordarme</span>
+                    </div>
+                    <button class="w-full bg-red-500 hover:bg-blue-600 text-white font-semibold py-4 reunded-x1 transition">
+                        Registrarse 
+                    </button>
+                    <p class="text-center text-black mt-6">
+                        Al hacer clic en Registrarse, aceptan los terminos de uso.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--Segundo ejercicio-->
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<section class="max-w-7xl mx-auto py-8 px-4">
+
+    <!-- Título -->
+    <h1 class="text-5xl font-bold text-center mb-12">
+        Novedades
+    </h1>
+    <!-- Contenedor productos -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Producto 1 -->
+        <div class="bg-gray-100 border rounded-2xl p-5">
+            <div class="bg-gray-50 rounded-xl flex justify-center">
+                <img 
+                src="img/camiseta_producto.png" 
+                alt="Camiseta Básica"
+                class="h-96 object-cover rounded-xl">
+            </div>
+            <div class="text-center mt-4">
+                <h2 class="text-3xl font-bold">
+                    Camiseta Básica
+                </h2>
+                <p class="text-3xl mt-2">
+                    $40.000
+                </p>
+            </div>
+        </div>
+        <!-- Producto 2 -->
+        <div class="bg-gray-100 border rounded-2xl p-5">
+            <div class="bg-gray-50 rounded-xl flex justify-center">
+                <img 
+                src="img/jeans_producto.png" 
+                alt="Jeans Clásicos"
+                class="h-96 object-cover rounded-xl">
+
+            </div>
+            <div class="text-center mt-4">
+                <h2 class="text-3xl font-bold">
+                    Jeans Clásicos
+                </h2>
+                <p class="text-3xl mt-2">
+                    $70.000
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+</head>
+<!--Tercer ejercicio-->
+<body class="bg-gray-200">
+<div class="max-w-7xl mx-auto p-6">
+    <!-- TITULO -->
+    <h1 class="text-5xl font-bold text-center mb-10 text-gray-800">
+        Destinos Turísticos
+    </h1>
+    <!-- CONTENEDOR TARJETAS -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- TARJETA 1 -->
+        <div class="bg-gray-100 rounded-2xl shadow-lg p-4">
+            <img  src="img/playa.png" alt="Playa tropical" class="w-full h-72 object-cover rounded-xl">
+            <h2 class="text-center text-3xl text-gray-600 mt-6 mb-4">
+                Playa tropical al atardecer
+            </h2>
+        </div>
+        <!-- TARJETA 2 -->
+        <div class="bg-gray-100 rounded-2xl shadow-lg p-4">
+            <img 
+            src="img/Europa.jpg" alt="Europa" class="w-full h-72 object-cover rounded-xl">
+            <h2 class="text-center text-3xl text-gray-600 mt-6 mb-4">
+                Europa
+            </h2>
+        </div>
+        <!-- TARJETA 3 -->
+        <div class="bg-gray-100 rounded-2xl shadow-lg p-4">
+            <img 
+            src="img/Isla.jpg"
+            alt="Isla"
+            class="w-full h-72 object-cover rounded-xl">
+            <h2 class="text-center text-3xl text-gray-600 mt-6 mb-4">
+                Isla paradisíaca
+            </h2>
+        </div>
+        <!-- TARJETA 4 -->
+        <div class="bg-gray-100 rounded-2xl shadow-lg p-4">
+            <img 
+            src="img/montaña-clima-min-e1533762913759.jpg" alt="Montaña" class="w-full h-72 object-cover rounded-xl">
+            <h2 class="text-center text-3xl text-gray-600 mt-6 mb-4">
+                Montañas
+            </h2>
+        </div>
+    </div>
+</div>
+</body>
+</body>
+</html>
